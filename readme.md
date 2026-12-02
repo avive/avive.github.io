@@ -34,6 +34,11 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 
 <br/>
 
+### **Product Development Consultant | AI-native startups** | Remote | 2025–Present
+Advise AI-native startups on product development and quality, most recently an AI video startup in Los Angeles on evals infrastructure.
+
+<br/>
+
 ### **Founder | [Polymyth](https://polymyth.quest)** | Remote | 2025–2026
 An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 - Designed and built a team of AI agents on Gemini and Claude for narration, roleplay, character creation, party coordination and rules questions
