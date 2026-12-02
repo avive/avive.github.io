@@ -1,7 +1,7 @@
-# Fractional CTO / CPO for AI Products | Serial Founder & Product Leader
+# AI Product Leader & Builder | Agents and Evals | Founder with a $65M Exit
 ## PROFESSIONAL SUMMARY
 
-Hands-on technology and product leader with 25+ years of experience building digital products used by millions of people worldwide, including the Musicsoft Arts mobile apps, Sony PlayStation video apps and the Grouper video site, and a serial founder with a $65M exit to Sony. Since 2025 I have designed, built and shipped three AI products to production, mostly alone: AI agent systems with tool use, browser automation, evals and the backend under them, in Rust and TypeScript. I help founders and product teams decide what to build, then design, build and ship AI products that work in production. Open to fractional CTO and CPO engagements, remote, on EU and US hours.
+Hands-on AI product and technology leader. Since 2025 I have designed, built and shipped three AI products to production, mostly alone: agent systems with tool use, browser agents, an MCP endpoint with its own OAuth server, evals and the backend under them, in Rust and TypeScript. I take products from 0 to 1, ship them to real users and improve them daily from what users run into. Before that, 25+ years of building products used by millions of people: the Grouper video site (co-founder and CTO, acquired by Sony for $65M), the Musicsoft Arts mobile apps (25M installs), Sony PlayStation video apps and multimedia features for Internet Explorer at Microsoft. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -21,12 +21,16 @@ Hands-on technology and product leader with 25+ years of experience building dig
 
 ### **Founder & CEO | [Workotron](https://workotron.com)** | Remote | 2025–Present
 A private, always-on AI computer with an AI chief of ops that runs a solo business's operations: email, customers, invoices, reminders, research and documents.
-- Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 70 ready-made business workflows, mostly in Rust
-- Built an agent runtime where every task is a supervised actor running an LLM workflow, with sandboxed tools, browser automation and an LLM-based firewall against prompt injection
-- Workflows improve themselves every night from the day's feedback, measured by evals
-- Ships four office apps with AI built in, a Skills directory with an MCP server, and bring-your-own-model support (ChatGPT plan, OpenRouter, self-hosted models)
-- Launched a private beta on 1 October 2026: almost 300 tasks completed for the first users, 96% of them successfully
-- Launched the 1.0 open beta with paid plans in November 2026, with each user on their own hosted machine
+- Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 84 ready-made business workflows, mostly in Rust
+- Opened the private beta in October 2026 and the 1.0 open beta with paid plans in November, each user on their own hosted machine: 297 of the 310 tasks that beta users or their schedules started finished successfully (96%), 142 of them on a schedule with nobody asking
+- Shipped 130+ releases in the first two months, driven by the issues real users met the day before
+- Built an agent runtime where every task is a supervised actor running an LLM workflow, with sandboxed tools, browser agents that operate websites for the user, and an LLM-based firewall against prompt injection
+- Built the eval system: 380 evals covering 102 of the 108 shipped workflows, each a simulated user session graded by an LLM judge (109 of 112 runs passed on 11 November 2026)
+- Workflows improve themselves on the user's machine from their own finished runs, weekly by default or nightly
+- Built an MCP endpoint with its own OAuth 2.1 server, so a user's own AI agents (Claude Code, Codex) can run their Workotron by talking to its chief of ops
+- Launched Workotron Skills, a public directory of 312 security-audited AI skills, with its own search and an MCP server that Claude Code, Codex, ChatGPT and the Claude app sign in to with OAuth
+- Ships four office apps with AI built in and bring-your-own-model support (ChatGPT plan, OpenRouter, self-hosted models)
+- Open-sourced [peer-channel](https://github.com/avive/peer-channel), which lets Claude Code, Codex and Antigravity sessions on one machine message each other, built for my own multi-agent development of Workotron
 
 <br/>
 
@@ -153,13 +157,13 @@ Contributed to core HTML5 concepts and multimedia technologies for Internet Expl
 
 ---
 ## SKILLS
-- **AI**: 🤖 AI Agents, 🧰 LLM Tool Use, 🧪 Evals, 🌐 Browser Automation, 🔐 Prompt Injection Defense
+- **AI**: 🤖 AI Agents, 🧰 LLM Tool Use, 🧪 Evals, 🌐 Browser Agents, 🔌 MCP and OAuth for Agents, 🔐 Prompt Injection Defense
 - **Leadership**: 🚀 Product Strategy, 🧑‍🤝‍🧑 Team Building, 🌍 Remote Management  
 - **Technical**: 📱 Full-Stack, ☁️ Cloud, Mobile and web Apps, 🧱 Blockchain  
 - **Product**: 🎨 UX Design, 🔍 User Research, 🔄 Rapid Prototyping  
 - **Business**: 📈 Growth Hacking, 💡 Startup Scaling
 - **Software**: Rust, TypeScript, React, Dart, Flutter, Swift, Go
-- **AI platforms**: Gemini, Claude, OpenAI, OpenRouter, Gemma, MCP
+- **AI platforms**: Gemini, Claude, OpenAI, OpenRouter, Gemma
 
 ---
 ## PASSION PROJECTS
