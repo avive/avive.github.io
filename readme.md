@@ -1,4 +1,4 @@
-# AI Product Leader & Builder | Agents and Evals | Founder with a $65M Exit
+# Fractional CPO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
 Hands-on AI product and technology leader. Since 2025 I have designed, built and shipped three AI products to production, mostly alone: agent systems with tool use, browser agents, an MCP endpoint with its own OAuth server, evals and the backend under them, in Rust and TypeScript. I take products from 0 to 1, ship them to real users and improve them daily from what users run into. Before that, 25+ years of building products used by millions of people: the Grouper video site (co-founder and CTO, acquired by Sony for $65M), the Musicsoft Arts mobile apps (25M installs), Sony PlayStation video apps and multimedia features for Internet Explorer at Microsoft. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
