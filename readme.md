@@ -19,6 +19,16 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 
 ---
 
+## OPEN SOURCE AND COMMUNITY TOOLS FOR AI-NATIVE DEVELOPERS
+Tools I built for my own daily work with coding agents, and shared with the AI-native developer community.
+- **[Action cards](https://gist.github.com/avive/8e8b7ae624f621989a09029f4c9e8377):** a Claude Code mod that turns walls of agent text into a card with one clear question and a recommended answer. [The post on X](https://x.com/avive/status/2113996164890611921)
+- **[fast-compact](https://gist.github.com/avive/5f75bb97039d0b66813d6cb09dcfda21):** a Claude Code skill and mod that compacts a full session about twice as fast as the built-in compaction. Posts on X: [the skill](https://x.com/avive/status/2114318756558016885) and [the mod](https://x.com/avive/status/2117012266600325233)
+- **[peer-channel](https://github.com/avive/peer-channel):** Claude Code, Codex and Antigravity sessions on one machine message each other, so one agent writes the spec, one writes the code and one reviews it. [The post on X](https://x.com/avive/status/2127799805426483698)
+- **[hgy](https://github.com/avive/hgy):** the open-source command-line client and libraries for Hyperground, the agent-first community network
+- **[Workotron Skills](https://skills.workotron.com):** a free public directory of 312 security-audited skills for AI agents, with search and an MCP server. [The post on X](https://x.com/avive/status/2123125171842081039)
+
+---
+
 ## PROFESSIONAL EXPERIENCE
 
 ### **Founder & CEO | [Workotron](https://workotron.com)** | Remote | 2025–Present
@@ -37,7 +47,6 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 - Built an MCP endpoint with its own OAuth 2.1 server, so a user's own AI agents (Claude Code, Codex) can run their Workotron by talking to its chief of ops
 - Launched Workotron Skills, a public directory of 312 security-audited AI skills, with its own search and an MCP server that Claude Code, Codex, ChatGPT and the Claude app sign in to with OAuth
 - Ships four office apps with AI built in and bring-your-own-model support (ChatGPT plan, OpenRouter, self-hosted models)
-- Open-sourced [peer-channel](https://github.com/avive/peer-channel), which lets Claude Code, Codex and Antigravity sessions on one machine message each other, built for my own multi-agent development of Workotron
 
 <br/>
 
