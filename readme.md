@@ -88,6 +88,7 @@ Led product development for an [open-source blockchain platform](https://github.
 - Led the product management team of 3 product managers, and set the UX vision
 - Designed, specced and led the building of all client apps and APIs, including the cross-platform Spacemesh desktop app (wallet and mining)
 - Maintained the project's open-source repositories together with outside collaborators
+- Ran usability studies and brought feedback from the project's large user community into the product
 - Designed the app in the open on Figma, for people not comfortable with command-line apps
 - The team grew to over 20 people full-time by 2019, fully remote from 2020 across 8 countries; we hired designers and developers from our open-source contributors
 - Directed development of core platform and applications with focus on energy efficiency
