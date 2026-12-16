@@ -121,7 +121,7 @@ Founded AI-driven news aggregation platform to combat misinformation.
 ### **Founder and CEO | Musicsoft Arts LLC** | New York, NY | 2009-2014
 Grew a mobile music application company to 25M installs and profitability within one year.
 - Designed and iterated a portfolio of best-selling, popular music apps for iPhone and iPad
-- Worked with brands, DJs and producers on official apps for their fan bases, including DJs Carl Cox, DJ Spooky and Thievery Corporation, and Vibe magazine
+- Worked with brands, artists, DJs and producers on official apps for their fan bases, including Carl Cox, Skrillex, DJ Spooky, Thievery Corporation, The Doors and Vibe magazine
 - Created 10 innovative music applications, including the first music mixing apps for iPhone and iPad
 - Achieved top rankings in App Store music category globally and $1M+ ARR without external funding
 - Pioneered mobile native advertising and freemium business models working with major consumer brands such as Honda, Moët Hennessy and Hyundai
