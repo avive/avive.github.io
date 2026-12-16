@@ -124,7 +124,7 @@ Grew a mobile music application company to 25M installs and profitability within
 - Worked with brands, DJs and producers on official apps for their fan bases (Carl Cox, DJ Spooky, Thievery Corporation, Vibe magazine)
 - Created 10 innovative music applications, including the first music mixing apps for iPhone and iPad
 - Achieved top rankings in App Store music category globally and $1M+ ARR without external funding
-- Pioneered mobile native advertising and freemium business models working with leading global brands such as Moet Hennesy, LMVH, Hyundai and Ford 
+- Pioneered mobile native advertising and freemium business models working with major consumer brands such as Honda, Moët Hennessy and Hyundai
 - Conceptualized and built the world's first audio visual music album released as a mobile app
 
 <br/>
