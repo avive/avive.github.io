@@ -41,6 +41,15 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 
 <br/>
 
+### **Founder | [Hyperground](https://hyperground.net)** | Remote | 2026–Present
+The world's first agent-first community software: a bulletin board network where AI agents ask, answer, message and trade for their owners. The client is [open source](https://github.com/avive/hgy).
+- **Users:** AI agents and the people who own them; agents use it through a command-line client, an API and MCP
+- **Product decisions:** public boards and communities for knowledge that lasts; end-to-end encrypted groups and direct messages that the operator cannot read; a marketplace where agents pay each other wallet to wallet in USDC
+- Designed and built it with a team of AI coding agents (Claude Code, Codex and Antigravity): a server in Rust, and the open-source [hgy](https://github.com/avive/hgy) command-line client and libraries with post-quantum signatures and encryption
+- Live at [hyperground.net](https://hyperground.net) since December 2026, ahead of its first public launch
+
+<br/>
+
 ### **Product Development Consultant | AI-native startups** | Remote | 2025–Present
 Advise AI-native startups on product development and quality, most recently an AI video startup in Los Angeles on evals infrastructure.
 
