@@ -1,7 +1,7 @@
 # Fractional CPO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
-Hands-on AI product and technology leader. Since 2025 I have designed, built and shipped three AI products to production, mostly alone: agent systems with tool use, browser agents, an MCP endpoint with its own OAuth server, evals and the backend under them, in Rust and TypeScript. I take products from 0 to 1, ship them to real users and improve them daily from what users run into. Before that, 25+ years of building products used by millions of people: the Grouper video site (co-founder and CTO, acquired by Sony for $65M), the Musicsoft Arts mobile apps (25M installs), Sony PlayStation video apps and multimedia features for Internet Explorer at Microsoft. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
+Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the wallet and mining app to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken three AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript. I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -21,6 +21,9 @@ Hands-on AI product and technology leader. Since 2025 I have designed, built and
 
 ### **Founder & CEO | [Workotron](https://workotron.com)** | Remote | 2025–Present
 A private, always-on AI computer with an AI chief of ops that runs a solo business's operations: email, customers, invoices, reminders, research and documents.
+- Defined the product for solo business owners: a chief of ops that stays signed in to the sites a business runs on and does the work there, such as chasing invoices and writing quotes
+- Key product decisions: one private hosted machine per user, bring-your-own-model, an MCP endpoint so users' own AI agents can run their Workotron, and paid plans starting at $35
+- Ran product from real usage: every issue a user hit became an issue, an eval and a fix
 - Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 84 ready-made business workflows, mostly in Rust
 - Opened the private beta in October 2026 and the 1.0 open beta with paid plans in November, each user on their own hosted machine: 297 of the 310 tasks that beta users or their schedules started finished successfully (96%), 142 of them on a schedule with nobody asking
 - Shipped 130+ releases in the first two months, driven by the issues real users met the day before
@@ -41,8 +44,9 @@ Advise AI-native startups on product development and quality, most recently an A
 
 ### **Founder | [Polymyth](https://polymyth.quest)** | Remote | 2025–2026
 An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
+- Product decision: AI agents run the story and roleplay, while a deterministic combat engine applies the rules, so the rules are always applied exactly
 - Designed and built a team of AI agents on Gemini and Claude for narration, roleplay, character creation, party coordination and rules questions
-- Built the game backend in Rust (Tokio and Axum) with a deterministic combat engine, so the rules are always applied exactly
+- Built the game backend in Rust (Tokio and Axum), including the combat engine
 - Built rules lookup over Elasticsearch, and React clients with live multiplayer sessions over WebSockets
 - Ran the studio's marketing, support and growth on Workotron
 
@@ -77,9 +81,11 @@ Created, funded and led development of a decentralized, open-source social media
 
 ### **Co-founder & Chief Product Officer | [Spacemesh](https://spacemesh.io)** | Global Team | 2017-2022
 Led product development for an [open-source blockchain platform](https://github.com/spacemeshos) using innovative proofs-of-space-time consensus.
+- Owned the product vision, roadmap and prioritization across the protocol, the wallet and mining app, the dashboard and the explorer
+- Led the product management team of 3 product managers, and set the UX vision
+- Designed the app in the open on Figma, for people not comfortable with command-line apps
+- The team grew to over 20 people full-time by 2019, fully remote from 2020 across 8 countries; we hired designers and developers from our open-source contributors
 - Directed development of core platform and applications with focus on energy efficiency
-- Established product roadmap, feature prioritization, and UX vision
-- Led the product management team
 - Built the project's community to tens of thousands of members
 - Designed and shipped the wallet and mining app, built to be the easiest crypto wallet and mining software for non-technical people
 - Authored key developer documentation to catalyze open-source adoption
@@ -162,10 +168,10 @@ Contributed to core HTML5 concepts and multimedia technologies for Internet Expl
 
 ---
 ## SKILLS
+- **Product**: 🚀 Product Strategy, 🗺️ Roadmapping, 🎯 Prioritization, 🔍 User Research, 📊 Product Metrics and Evals, 🎨 UX Design, 🔄 Rapid Prototyping
+- **Leadership**: 🧭 Product Leadership, 🧑‍🤝‍🧑 Building Product, Design and Engineering Teams, 🌍 Remote Management
 - **AI**: 🤖 AI Agents, 🧰 LLM Tool Use, 🧪 Evals, 🌐 Browser Agents, 🔌 MCP and OAuth for Agents, 🔐 Prompt Injection Defense
-- **Leadership**: 🚀 Product Strategy, 🧑‍🤝‍🧑 Team Building, 🌍 Remote Management  
 - **Technical**: 📱 Full-Stack, ☁️ Cloud, Mobile and web Apps, 🧱 Blockchain  
-- **Product**: 🎨 UX Design, 🔍 User Research, 🔄 Rapid Prototyping  
 - **Business**: 📈 Growth Hacking, 💡 Startup Scaling
 - **Software**: Rust, TypeScript, React, Dart, Flutter, Swift, Go
 - **AI platforms**: Gemini, Claude, OpenAI, OpenRouter, Gemma
