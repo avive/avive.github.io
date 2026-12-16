@@ -21,9 +21,9 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 
 ### **Founder & CEO | [Workotron](https://workotron.com)** | Remote | 2025–Present
 A private, always-on AI computer with an AI chief of ops that runs a solo business's operations: email, customers, invoices, reminders, research and documents.
-- Defined the product for solo business owners: a chief of ops that stays signed in to the sites a business runs on and does the work there, such as chasing invoices and writing quotes
-- Key product decisions: one private hosted machine per user, bring-your-own-model, an MCP endpoint so users' own AI agents can run their Workotron, and paid plans starting at $35
-- Ran product from real usage: every issue a user hit became an issue, an eval and a fix
+- **Users:** solo business owners who need their operations run for them
+- **Product decisions:** a chief of ops that stays signed in to the sites a business runs on and does the work there, such as chasing invoices and writing quotes; one private hosted machine per user; bring-your-own-model; an MCP endpoint so users' own AI agents can run their Workotron; paid plans starting at $35; every issue a user hits becomes an issue, an eval and a fix
+- **Results:** private beta in October 2026 and the 1.0 open beta with paid plans in November; 96% of the tasks beta users started finished successfully; 130+ releases in the first two months
 - Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 84 ready-made business workflows, mostly in Rust
 - Opened the private beta in October 2026 and the 1.0 open beta with paid plans in November, each user on their own hosted machine: 297 of the 310 tasks that beta users or their schedules started finished successfully (96%), 142 of them on a schedule with nobody asking
 - Shipped 130+ releases in the first two months, driven by the issues real users met the day before
@@ -44,7 +44,8 @@ Advise AI-native startups on product development and quality, most recently an A
 
 ### **Founder | [Polymyth](https://polymyth.quest)** | Remote | 2025–2026
 An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
-- Product decision: AI agents run the story and roleplay, while a deterministic combat engine applies the rules, so the rules are always applied exactly
+- **Users:** D&D 5E players who want to play together online, with an AI Game Master running the table
+- **Product decisions:** AI agents run the story and roleplay, while a deterministic combat engine applies the rules, so the rules are always applied exactly; live multiplayer sessions for the whole party
 - Designed and built a team of AI agents on Gemini and Claude for narration, roleplay, character creation, party coordination and rules questions
 - Built the game backend in Rust (Tokio and Axum), including the combat engine
 - Built rules lookup over Elasticsearch, and React clients with live multiplayer sessions over WebSockets
@@ -54,6 +55,8 @@ An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 
 ### **Founder | [Skillful](https://skillfulapp.com)** | Remote | 2025–2026
 A video coaching marketplace for music education: learners buy lessons, submit assignment videos and get personal video feedback from coaches.
+- **Users:** music learners, and the coaches who teach them
+- **Product decisions:** coaching through video assignments, where learners submit videos and coaches answer with personal video feedback; AI video analysis and captions on every submission; a marketplace with coach onboarding and automatic payouts
 - Designed and built the full platform: React and TypeScript web app, Firebase and Google Cloud backend
 - Built an AI video pipeline: Gemini video analysis, speech-to-text captions and HLS transcoding
 - Built marketplace payments on Stripe Connect with coach onboarding and automatic payouts
