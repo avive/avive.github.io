@@ -32,7 +32,7 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 - Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 84 ready-made business workflows, mostly in Rust
 - Opened the private beta in October 2026 and the 1.0 open beta with paid plans in November, each user on their own hosted machine: 297 of the 310 tasks that beta users or their schedules started finished successfully (96%), 142 of them on a schedule with nobody asking
 - Built an agent runtime where every task is a supervised actor running an LLM workflow, with sandboxed tools, browser agents that operate websites for the user, and an LLM-based firewall against prompt injection
-- Built the evals infrastructure for loop engineering: 380 evals covering 102 of the 108 shipped workflows, each a simulated user session graded by an LLM judge (109 of 112 runs passed on 11 November 2026)
+- Built the evals infrastructure for loop engineering: 399 workflow evals covering 102 of the 108 shipped workflows, each a simulated user session graded by an LLM judge, plus browser, firewall and file-check suites; every bug and reported user issue is converted to an eval
 - Workflows improve themselves on the user's machine from their own finished runs, weekly by default or nightly
 - Built an MCP endpoint with its own OAuth 2.1 server, so a user's own AI agents (Claude Code, Codex) can run their Workotron by talking to its chief of ops
 - Launched Workotron Skills, a public directory of 312 security-audited AI skills, with its own search and an MCP server that Claude Code, Codex, ChatGPT and the Claude app sign in to with OAuth
