@@ -11,6 +11,8 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 <br/>
 💻 [Code](https://github.com/avive): Open source projects on Github, 17,916 contributions in the last year
 <br/>
+📊 [Viberank](https://www.viberank.app/profile/avive): My rank in developers' global AI token usage
+<br/>
 🔗 [LinkedIn](https://www.linkedin.com/in/avive): Professional profile
 <br/>
 🌳 [Linktree](https://linktr.ee/avive): My Linktree
