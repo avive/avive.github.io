@@ -71,7 +71,7 @@ An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 A video coaching marketplace for music education: learners buy lessons, submit assignment videos and get personal video feedback from coaches.
 - **Users:** music learners, and the coaches who teach them; worked with music educators on the course format
 - **Product decisions:** coaching through video assignments, where learners submit videos and coaches answer with personal video feedback; AI video analysis and captions on every submission; a marketplace with coach onboarding and automatic payouts
-- **Results:** built and launched the marketplace in three months, alone: 504 commits and about 2,000 automated tests, from unit tests of the payment flows to end-to-end tests in the browser
+- **Results:** built and launched the marketplace in three months, alone: 504 commits and about 2,000 automated tests, from unit tests of the backend to end-to-end tests in the browser
 - Designed and built the full platform: React and TypeScript web app, Firebase and Google Cloud backend
 - Built an AI video pipeline: Gemini video analysis, speech-to-text captions and HLS transcoding
 - Built marketplace payments on Stripe Connect with coach onboarding and automatic payouts
