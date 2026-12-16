@@ -83,6 +83,7 @@ Created, funded and led development of a decentralized, open-source social media
 Led product development for an [open-source blockchain platform](https://github.com/spacemeshos) using innovative proofs-of-space-time consensus.
 - Owned the product vision, roadmap and prioritization across the protocol, the wallet and mining app, the dashboard and the explorer
 - Led the product management team of 3 product managers, and set the UX vision
+- Designed, specced and led the building of all client apps and APIs, including the cross-platform desktop wallet
 - Designed the app in the open on Figma, for people not comfortable with command-line apps
 - The team grew to over 20 people full-time by 2019, fully remote from 2020 across 8 countries; we hired designers and developers from our open-source contributors
 - Directed development of core platform and applications with focus on energy efficiency
