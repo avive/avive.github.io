@@ -1,7 +1,7 @@
 # Fractional CPO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
-Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the wallet and mining app to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken three AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript. I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
+Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken three AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript. I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -84,15 +84,15 @@ Created, funded and led development of a decentralized, open-source social media
 
 ### **Co-founder & Chief Product Officer | [Spacemesh](https://spacemesh.io)** | Global Team | 2017-2022
 Led product development for an [open-source blockchain platform](https://github.com/spacemeshos) using innovative proofs-of-space-time consensus.
-- Owned the product vision, roadmap and prioritization across the protocol, the wallet and mining app, the dashboard and the explorer
+- Owned the product vision, roadmap and prioritization across the protocol, the Spacemesh desktop app, the dashboard and the explorer
 - Led the product management team of 3 product managers, and set the UX vision
-- Designed, specced and led the building of all client apps and APIs, including the cross-platform desktop wallet
+- Designed, specced and led the building of all client apps and APIs, including the cross-platform Spacemesh desktop app (wallet and mining)
 - Maintained the project's open-source repositories together with outside collaborators
 - Designed the app in the open on Figma, for people not comfortable with command-line apps
 - The team grew to over 20 people full-time by 2019, fully remote from 2020 across 8 countries; we hired designers and developers from our open-source contributors
 - Directed development of core platform and applications with focus on energy efficiency
 - Built the project's community to tens of thousands of members
-- Designed and shipped the wallet and mining app, built to be the easiest crypto wallet and mining software for non-technical people
+- Designed and shipped the Spacemesh desktop app, built to be the easiest crypto wallet and mining software for non-technical people
 - Authored key developer documentation to catalyze open-source adoption
 - Built and managed remote teams across multiple time zones for effective delivery
 - Designed, led development and launched the project's [dashboard](https://dash.spacemesh.io/) and [explorer](https://explorer.spacemesh.io/overview) apps.
