@@ -1,7 +1,7 @@
 # Fractional CPO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
-Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken three AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript. I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
+Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken three AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript (17,916 GitHub contributions in the last year). I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -9,7 +9,7 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 <br/>
 🖌️ [Designs](https://www.figma.com/@avive): Product design work on Figma
 <br/>
-💻 [Code](https://github.com/avive): Open source projects on Github
+💻 [Code](https://github.com/avive): Open source projects on Github, 17,916 contributions in the last year
 <br/>
 🔗 [LinkedIn](https://www.linkedin.com/in/avive): Professional profile
 <br/>
@@ -24,12 +24,12 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 - **Users:** solo business owners who need their operations run for them
 - **Product decisions:** a chief of ops that stays signed in to the sites a business runs on and does the work there, such as chasing invoices and writing quotes; one private hosted machine per user; bring-your-own-model; an MCP endpoint so users' own AI agents can run their Workotron; paid plans starting at $35
 - **Product improvement loops:** ran loops on anonymized, ongoing usage by beta users, with evals and overnight bug fixes based on real usage
-- **Results:** private beta in October 2026 and the 1.0 open beta with paid plans in November; 96% of the tasks beta users started finished successfully; 130+ releases in the first two months
+- **Release velocity:** continuous releases, 143 in the 10 weeks since v1.0 in October 2026, about two a day
+- **Results:** private beta in October 2026 and the 1.0 open beta with paid plans in November; 96% of the tasks beta users started finished successfully
 - Designed and built the whole system, mostly alone: the agent runtime, the machine image, web, iOS and Android apps, and 84 ready-made business workflows, mostly in Rust
 - Opened the private beta in October 2026 and the 1.0 open beta with paid plans in November, each user on their own hosted machine: 297 of the 310 tasks that beta users or their schedules started finished successfully (96%), 142 of them on a schedule with nobody asking
-- Shipped 130+ releases in the first two months, driven by the issues real users met the day before
 - Built an agent runtime where every task is a supervised actor running an LLM workflow, with sandboxed tools, browser agents that operate websites for the user, and an LLM-based firewall against prompt injection
-- Built the eval system: 380 evals covering 102 of the 108 shipped workflows, each a simulated user session graded by an LLM judge (109 of 112 runs passed on 11 November 2026)
+- Built the evals infrastructure for loop engineering: 380 evals covering 102 of the 108 shipped workflows, each a simulated user session graded by an LLM judge (109 of 112 runs passed on 11 November 2026)
 - Workflows improve themselves on the user's machine from their own finished runs, weekly by default or nightly
 - Built an MCP endpoint with its own OAuth 2.1 server, so a user's own AI agents (Claude Code, Codex) can run their Workotron by talking to its chief of ops
 - Launched Workotron Skills, a public directory of 312 security-audited AI skills, with its own search and an MCP server that Claude Code, Codex, ChatGPT and the Claude app sign in to with OAuth
