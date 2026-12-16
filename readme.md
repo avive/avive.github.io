@@ -59,6 +59,7 @@ Advise AI-native startups on product development and quality, most recently an A
 An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 - **Users:** D&D 5E players who want to play together online, with an AI Game Master running the table
 - **Product decisions:** AI agents run the story and roleplay, while a deterministic combat engine applies the rules, so the rules are always applied exactly; live multiplayer sessions for the whole party
+- **Results:** built and shipped a full multiplayer game in five months, mostly alone: 7,774 commits, over 7,000 automated tests, and 358 LLM-judged evals that grade the AI Game Master's rulings, roleplay and character creation
 - Designed and built a team of AI agents on Gemini and Claude for narration, roleplay, character creation, party coordination and rules questions
 - Built the game backend in Rust (Tokio and Axum), including the combat engine
 - Built rules lookup over Elasticsearch, and React clients with live multiplayer sessions over WebSockets
@@ -70,6 +71,7 @@ An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 A video coaching marketplace for music education: learners buy lessons, submit assignment videos and get personal video feedback from coaches.
 - **Users:** music learners, and the coaches who teach them; worked with music educators on the course format
 - **Product decisions:** coaching through video assignments, where learners submit videos and coaches answer with personal video feedback; AI video analysis and captions on every submission; a marketplace with coach onboarding and automatic payouts
+- **Results:** built and launched the marketplace in three months, alone: 504 commits and about 2,000 automated tests, from unit tests of the payment flows to end-to-end tests in the browser
 - Designed and built the full platform: React and TypeScript web app, Firebase and Google Cloud backend
 - Built an AI video pipeline: Gemini video analysis, speech-to-text captions and HLS transcoding
 - Built marketplace payments on Stripe Connect with coach onboarding and automatic payouts
