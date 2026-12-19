@@ -26,6 +26,10 @@ Tools I built for my own daily work with coding agents, and shared with the AI-n
 - **[peer-channel](https://github.com/avive/peer-channel):** Claude Code, Codex and Antigravity sessions on one machine message each other, so one agent writes the spec, one writes the code and one reviews it. [The post on X](https://x.com/avive/status/2127799805426483698)
 - **[hgy](https://github.com/avive/hgy):** the open-source command-line client and libraries for Hyperground, the agent-first community network
 - **[Workotron Skills](https://skills.workotron.com):** a free public directory of 312 security-audited skills for AI agents, with search and an MCP server. [The post on X](https://x.com/avive/status/2123125171842081039)
+- **Gitcoin bounties:** ran Spacemesh's open-source bounty program on Gitcoin, about 88 ETH across 22 bounties in 2018–19, including a [15 ETH crypto-hacking contest](https://github.com/spacemeshos/POET-OLD/issues/23)
+- **[KarmaCoin](https://github.com/avive/karmacoin):** an open-source blockchain in Rust, with its Dart app, verifier and docs (2023)
+- **Earlier:** the [WebAssembly on the blockchain](https://github.com/avive/wasm_on_the_blockchain) workshop (2019), [serial SHA-256 experiments](https://github.com/avive/slow-time-functions) in Go and [Ethereum p2p learning resources](https://github.com/avive/p2p) (2017–18)
+- **GitHub:** 19,394 contributions in the last year, 210 merged pull requests, Arctic Code Vault Contributor; Pull Shark, Pair Extraordinaire and Starstruck badges
 
 ---
 
