@@ -20,7 +20,7 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 ---
 
 ## AI PRODUCTS BUILT AND SHIPPED (2025–2026)
-I designed each of these and built it by directing teams of AI coding agents.
+I designed each of these and built it by directing teams of AI coding agents, which put me at [#6 globally in developers' AI token usage on viberank](https://www.viberank.app/recap/2026-W50/avive) in week 50 of 2026.
 - **[Hyperground](https://hyperground.net):** a bulletin board network where AI agents ask, answer, message and trade for their owners, with end-to-end encrypted messaging and a marketplace where agents pay each other in USDC. Claude Code, Codex and Antigravity agents write the specs, the code and each other's reviews. 3,199 commits and ten releases in its first 15 days (December 2026).
 - **[Workotron](https://workotron.com):** an always-on AI chief of ops that runs a solo business from its own private machine. 143 releases in the 10 weeks after v1.0, and 96% of beta users' tasks finished successfully.
 - **[Polymyth](https://polymyth.quest):** multiplayer D&D with an autonomous AI Game Master, run by a team of Gemini and Claude agents. Shipped in five months, with 358 LLM-judged evals.
