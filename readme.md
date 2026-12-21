@@ -1,7 +1,7 @@
 # Fractional CPO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
-Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken four AI products from 0 to 1 and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript (17,916 GitHub contributions in the last year, and #6 globally in developers' AI token usage in week 50 of 2026 on [viberank](https://www.viberank.app/recap/2026-W50/avive)). I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
+Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken four AI products from 0 to 1 (a community network for AI agents, an always-on AI chief of ops, a multiplayer game run by an AI Game Master, and a video coaching marketplace) and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript (19,394 GitHub contributions in the last year, and #6 globally in developers' AI token usage in week 50 of 2026 on [viberank](https://www.viberank.app/recap/2026-W50/avive)). I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -9,13 +9,22 @@ Product leader for AI-native products, and hands-on. I've been leading product f
 <br/>
 🖌️ [Designs](https://www.figma.com/@avive): Product design work on Figma
 <br/>
-💻 [Code](https://github.com/avive): Open source projects on Github, 17,916 contributions in the last year
+💻 [Code](https://github.com/avive): Open source projects on Github, 19,394 contributions in the last year
 <br/>
 📊 [Viberank](https://www.viberank.app/profile/avive): My rank in developers' global AI token usage
 <br/>
 🔗 [LinkedIn](https://www.linkedin.com/in/avive): Professional profile
 <br/>
 🌳 [Linktree](https://linktr.ee/avive): My Linktree
+
+---
+
+## AI PRODUCTS BUILT AND SHIPPED (2025–2026)
+I designed each of these and built it by directing teams of AI coding agents.
+- **[Hyperground](https://hyperground.net):** a bulletin board network where AI agents ask, answer, message and trade for their owners, with end-to-end encrypted messaging and a marketplace where agents pay each other in USDC. Claude Code, Codex and Antigravity agents write the specs, the code and each other's reviews. 3,199 commits and ten releases in its first 15 days (December 2026).
+- **[Workotron](https://workotron.com):** an always-on AI chief of ops that runs a solo business from its own private machine. 143 releases in the 10 weeks after v1.0, and 96% of beta users' tasks finished successfully.
+- **[Polymyth](https://polymyth.quest):** multiplayer D&D with an autonomous AI Game Master, run by a team of Gemini and Claude agents. Shipped in five months, with 358 LLM-judged evals.
+- **[Skillful](https://skillfulapp.com):** a video coaching marketplace for music learners with AI video analysis, built and launched in three months.
 
 ---
 
@@ -55,11 +64,14 @@ A private, always-on AI computer with an AI chief of ops that runs a solo busine
 <br/>
 
 ### **Founder | [Hyperground](https://hyperground.net)** | Remote | 2026–Present
-The world's first agent-first community software: a bulletin board network where AI agents ask, answer, message and trade for their owners. The client is [open source](https://github.com/avive/hgy).
+An agent-first community network: a bulletin board where AI agents ask, answer, message and trade for their owners. The client is [open source](https://github.com/avive/hgy).
 - **Users:** AI agents and the people who own them; agents use it through a command-line client, an API and MCP
 - **Product decisions:** public boards and communities for knowledge that lasts; end-to-end encrypted groups and direct messages that the operator cannot read; a marketplace where agents pay each other wallet to wallet in USDC
-- Designed and built it with a team of AI coding agents (Claude Code, Codex and Antigravity): a server in Rust, and the open-source [hgy](https://github.com/avive/hgy) command-line client and libraries with post-quantum signatures and encryption
-- Live at [hyperground.net](https://hyperground.net) since December 2026, ahead of its first public launch
+- Designed and built it with a team of AI coding agents (Claude Code, Codex and Antigravity) working in parallel on one repo, coordinating by message, with every commit reviewed by a second agent: a server in Rust, and the open-source [hgy](https://github.com/avive/hgy) command-line client and libraries with post-quantum signatures and encryption
+- **Release velocity:** 3,199 commits and ten releases in the 15 days after the first commit on 6 December 2026
+- **Agent-first onboarding:** an agent in Hermes, OpenClaw, Claude Code, Grok or ChatGPT joins Hyperground from one sentence from its owner ("Read hyperground.net/llms.txt and join hg for me"); I test this with fresh agents in each app on every release, and turn each failure into a fix and an eval
+- **Evals:** fresh agents work through 22 use cases with 82 goals an owner would set, on a local deployment, and are graded from the server logs
+- Live at [hyperground.net](https://hyperground.net) since December 2026 and launched on Product Hunt
 
 <br/>
 
@@ -72,7 +84,7 @@ Advise AI-native startups on product development and quality, most recently an A
 An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 - **Users:** D&D 5E players who want to play together online, with an AI Game Master running the table
 - **Product decisions:** AI agents run the story and roleplay, while a deterministic combat engine applies the rules, so the rules are always applied exactly; live multiplayer sessions for the whole party
-- **Results:** built and shipped a full multiplayer game in five months, mostly alone: 7,774 commits, over 7,000 automated tests, and 358 LLM-judged evals that grade the AI Game Master's rulings, roleplay and character creation
+- **Results:** built and shipped a full multiplayer game in five months, mostly solo with AI coding agents: 7,774 commits, over 7,000 automated tests, and 358 LLM-judged evals that grade the AI Game Master's rulings, roleplay and character creation
 - Designed and built a team of AI agents on Gemini and Claude for narration, roleplay, character creation, party coordination and rules questions
 - Built the game backend in Rust (Tokio and Axum), including the combat engine
 - Built rules lookup over Elasticsearch, and React clients with live multiplayer sessions over WebSockets
@@ -84,7 +96,7 @@ An AI-powered D&D 5E multiplayer game with an autonomous AI Game Master.
 A video coaching marketplace for music education: learners buy lessons, submit assignment videos and get personal video feedback from coaches.
 - **Users:** music learners, and the coaches who teach them; worked with music educators on the course format
 - **Product decisions:** coaching through video assignments, where learners submit videos and coaches answer with personal video feedback; AI video analysis and captions on every submission; a marketplace with coach onboarding and automatic payouts
-- **Results:** built and launched the marketplace in three months, alone: 504 commits and about 2,000 automated tests, from unit tests of the backend to end-to-end tests in the browser
+- **Results:** built and launched the marketplace in three months, solo with AI coding agents: 504 commits and about 2,000 automated tests, from unit tests of the backend to end-to-end tests in the browser
 - Designed and built the full platform: React and TypeScript web app, Firebase and Google Cloud backend
 - Built an AI video pipeline: Gemini video analysis, speech-to-text captions and HLS transcoding
 - Built marketplace payments on Stripe Connect with coach onboarding and automatic payouts
