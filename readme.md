@@ -1,7 +1,7 @@
-# Fractional CPO / Product Engineer
+# Fractional CPO / CTO / Product Engineer
 ## PROFESSIONAL SUMMARY
 
-Product leader for AI-native products, and hands-on. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken four AI products from 0 to 1 (a community network for AI agents, an always-on AI chief of ops, a multiplayer game run by an AI Game Master, and a video coaching marketplace) and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript (19,394 GitHub contributions in the last year, and #6 globally in developers' AI token usage in week 50 of 2026 on [viberank](https://www.viberank.app/recap/2026-W50/avive)). I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote on EU and US East Coast hours.
+Product leader for AI-native products, and hands-on. Every issue my users hit becomes an eval, and the evals run before every release. I've been leading product for successful startups for 25+ years: co-founder and Chief Product Officer of Spacemesh for 5 years, where I owned the roadmap, led the product management team and shipped the Spacemesh desktop app (wallet and mining) to a community of tens of thousands; co-founder of Grouper (acquired by Sony for $65M); founder of Musicsoft Arts (25M installs, profitable without outside funding). Since 2025 I have taken four AI products from 0 to 1 (a community network for AI agents, an always-on AI chief of ops, a multiplayer game run by an AI Game Master, and a video coaching marketplace) and shipped them to real users, deciding what to build from what users run into each day and releasing daily: agent systems, browser agents, evals and an MCP endpoint, mostly built myself in Rust and TypeScript (19,394 GitHub contributions in the last year, and #6 globally in developers' AI token usage in week 50 of 2026 on [viberank](https://www.viberank.app/recap/2026-W50/avive)). I optimize for building AI products that empower people and don't replace them. Open to AI product and technology leadership roles (CPO, Head of Product, CTO), full-time or fractional, in Tel Aviv or remote in any time zone.
 
 🎨 [Portfolio](https://www.behance.net/aviveyal07926b): A showcase of some of the apps I've built 
 <br/>
@@ -232,4 +232,4 @@ Contributed to core HTML5 concepts and multimedia technologies for Internet Expl
 - 🖼️ [NFTs Collection](https://opensea.io/avive)
 
 ## EDUCATION
-Bs. c Philosophy and Computer Science, Tel Aviv University
+B.Sc. Philosophy and Computer Science, Tel Aviv University
