@@ -233,5 +233,3 @@ Contributed to core HTML5 concepts and multimedia technologies for Internet Expl
 
 ## EDUCATION
 Bs. c Philosophy and Computer Science, Tel Aviv University
-
-<!-- hg-R4TX8KWN -->
